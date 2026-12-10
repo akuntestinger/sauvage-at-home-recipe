@@ -32,6 +32,9 @@ REQUIRED_MARKERS = ("15%", "48 hours", "14 days")
 REQUIRED_SAFETY = ("patch test", "flammable", "ventilat", "store")
 
 
+# Gate: the entry must stay a complete, safe recipe — all six scent notes,
+# all three timing markers (48 h maceration, 14-day rest, 15% strength),
+# and all four safety keywords must survive any future edit.
 def check_entry() -> None:
     try:
         ENTRY.encode("utf-8")
